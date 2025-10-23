@@ -1,0 +1,6 @@
+id=lg_sounds
+name=LG System Sounds for LineageOS
+version=1.0
+versionCode=1
+author=ShipmasterKyle
+description=Installs stock LG ringtones as well as notification and touch sounds on LineageOS.
